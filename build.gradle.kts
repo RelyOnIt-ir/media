@@ -16,8 +16,7 @@ import java.io.File
 
 buildscript {
   repositories {
-    google()
-    mavenCentral()
+    maven { url = uri("https://maven.myket.ir/") }
   }
   dependencies {
     // Use the legacy 'buildscript' classpath mechanism instead of the modern 'plugins' block
@@ -42,8 +41,7 @@ plugins {
 
 allprojects {
   repositories {
-    google()
-    mavenCentral()
+    maven { url = uri("https://maven.myket.ir/") }
     maven {
       url = uri("https://jitpack.io")
       content { includeGroup("com.github.philburk") }

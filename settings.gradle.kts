@@ -17,9 +17,7 @@ pluginManagement {
   includeBuild("build-logic-settings")
   includeBuild("build-logic")
   repositories {
-    google()
-    mavenCentral()
-    gradlePluginPortal()
+    maven { url = uri("https://maven.myket.ir/") }
   }
 }
 

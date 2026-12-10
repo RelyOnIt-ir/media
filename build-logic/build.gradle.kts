@@ -14,9 +14,7 @@
 plugins { `kotlin-dsl` }
 
 repositories {
-  google()
-  mavenCentral()
-  gradlePluginPortal()
+  maven { url = uri("https://maven.myket.ir/") }
 }
 
 dependencies {

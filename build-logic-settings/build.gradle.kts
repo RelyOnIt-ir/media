@@ -18,6 +18,5 @@ group = "androidx.media3.buildlogic"
 version = "1.0"
 
 repositories {
-  google()
-  mavenCentral()
+  maven { url = uri("https://maven.myket.ir/") }
 }
